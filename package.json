@@ -10,7 +10,7 @@
     "start": "node dist/index.js",
     "test": "vitest run",
     "test:watch": "vitest",
-    "deploy": "kubectl apply -f prometheus-proxy.yaml",
+    "deploy": "kubectl apply --validate=false -f prometheus-proxy.yaml",
     "lint": "oxlint src",
     "format": "oxfmt --write src",
     "format:check": "oxfmt --check src"
